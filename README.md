@@ -19,17 +19,17 @@ To sketch the given drawing with dimensions using Fusion 360 tool.
 1. Launch Autodesk Fusion 360 and open a new design.
 2. Select Create Sketch and choose the Front Plane.
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/EX.No.2.1-CREATE-A-3D-SOLID-MODEL-FROM-ISOMETRIC-DRAWING/blob/7e45331bce9df7b30d27ac6b2924d5c3eab2ad31/Screenshot%202026-12-06%20180205.png)
 
 ### Step 2: Modelling the Base Structure
 
 1. Choose the Two-Point Rectangle option and draw a rectangle measuring 100 mm in length and 30 mm in breadth.
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/EX.No.2.1-CREATE-A-3D-SOLID-MODEL-FROM-ISOMETRIC-DRAWING/blob/7e45331bce9df7b30d27ac6b2924d5c3eab2ad31/Screenshot%202026-12-06%20180209.png)
 
 2. Complete the sketch and select Extrude.
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/EX.No.2.1-CREATE-A-3D-SOLID-MODEL-FROM-ISOMETRIC-DRAWING/blob/7e45331bce9df7b30d27ac6b2924d5c3eab2ad31/Screenshot%202026-12-06%20180217.png)
 
 3. Enter 50 mm as the extrusion distance and confirm the feature.
 
@@ -39,7 +39,7 @@ To sketch the given drawing with dimensions using Fusion 360 tool.
 2. Start a fresh sketch and create another rectangle of 100 mm × 30 mm.
 3. Finish the sketch and use Extrude to extend it by 10 mm.
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/EX.No.2.1-CREATE-A-3D-SOLID-MODEL-FROM-ISOMETRIC-DRAWING/blob/7e45331bce9df7b30d27ac6b2924d5c3eab2ad31/Screenshot%202026-12-06%20180221.png)
 
 ### Step 4: Adding the Centre Circle
 
@@ -47,11 +47,11 @@ To sketch the given drawing with dimensions using Fusion 360 tool.
 2. Create a new sketch and choose the Center-Point Circle tool.
 3. Draw a central circle with a diameter of 30 mm.
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/EX.No.2.1-CREATE-A-3D-SOLID-MODEL-FROM-ISOMETRIC-DRAWING/blob/7e45331bce9df7b30d27ac6b2924d5c3eab2ad31/Screenshot%202026-12-06%20180225.png)
 
 4. Finish the sketch and extrude the circle to a depth of 20 mm.
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/EX.No.2.1-CREATE-A-3D-SOLID-MODEL-FROM-ISOMETRIC-DRAWING/blob/7e45331bce9df7b30d27ac6b2924d5c3eab2ad31/Screenshot%202026-12-06%20180228.png)
 
 ### Step 5: Making the Small Top Square
 
@@ -59,11 +59,11 @@ To sketch the given drawing with dimensions using Fusion 360 tool.
 2. Mark the centre using the given 15 mm reference distances.
 3. Draw a 5 mm square using the Two-Point Rectangle command.
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/EX.No.2.1-CREATE-A-3D-SOLID-MODEL-FROM-ISOMETRIC-DRAWING/blob/7e45331bce9df7b30d27ac6b2924d5c3eab2ad31/Screenshot%202026-12-06%20180231.png)
 
 4. Complete the sketch and extrude the square by 5 mm.
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/EX.No.2.1-CREATE-A-3D-SOLID-MODEL-FROM-ISOMETRIC-DRAWING/blob/7e45331bce9df7b30d27ac6b2924d5c3eab2ad31/Screenshot%202026-12-06%20180234.png)
 
 ### Step 6: Adding the Top Circular Portion
 
@@ -71,7 +71,7 @@ To sketch the given drawing with dimensions using Fusion 360 tool.
 2. Position the circle at a length distance of 15 mm using the breadth as the reference.
 3. Draw a circle of 20 mm diameter.
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/EX.No.2.1-CREATE-A-3D-SOLID-MODEL-FROM-ISOMETRIC-DRAWING/blob/7e45331bce9df7b30d27ac6b2924d5c3eab2ad31/Screenshot%202026-12-06%20180238.png)
 
 4. Finish the sketch and apply an extrusion of 5 mm.
 
@@ -87,7 +87,7 @@ To sketch the given drawing with dimensions using Fusion 360 tool.
 
 1. Select Chamfer from the Modify menu.
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/EX.No.2.1-CREATE-A-3D-SOLID-MODEL-FROM-ISOMETRIC-DRAWING/blob/7e45331bce9df7b30d27ac6b2924d5c3eab2ad31/Screenshot%202026-12-06%20180241.png)
 
 2. Choose the required front edges of the rectangular feature.
 3. Apply the Two-Distance or Distance-and-Angle method.
@@ -102,7 +102,7 @@ To sketch the given drawing with dimensions using Fusion 360 tool.
 1. Enter the Drawing workspace from the completed 3D design.
 2. Choose the ISO drawing standard.
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/EX.No.2.1-CREATE-A-3D-SOLID-MODEL-FROM-ISOMETRIC-DRAWING/blob/141389037f9a5c864eb15e15fb34cd5d3e0be217/Screenshot%202026-12-06%20180250.png)
 
 3. Insert the isometric representation of the component.
 
@@ -122,11 +122,10 @@ To sketch the given drawing with dimensions using Fusion 360 tool.
 
 ### 3D Model
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/EX.No.2.1-CREATE-A-3D-SOLID-MODEL-FROM-ISOMETRIC-DRAWING/blob/141389037f9a5c864eb15e15fb34cd5d3e0be217/Screenshot%202026-12-06%20180254.png)
 
-### 2D Engineering Drawing
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/EX.No.2.1-CREATE-A-3D-SOLID-MODEL-FROM-ISOMETRIC-DRAWING/blob/141389037f9a5c864eb15e15fb34cd5d3e0be217/Screenshot%202026-12-06%20180303.png)
 
 ## RESULT
 
