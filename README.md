@@ -1,76 +1,133 @@
-# EX.No.2.1  CREATE A 3D SOLID MODEL FROM ISOMETRIC DRAWING
-## Date:
+
+# Ex.No.-2.1 - Create a 3D Solid Model from Isometric Drawing
 
 ## AIM
-To create a 3Dmodel from the given isometric drawing using fusion 360 tool. 
+
+To sketch the given drawing with dimensions using Fusion 360 tool.
 
 ## REQUIREMENTS
-1. Autodesk fusion 360
+
+1. Autodesk Fusion 360
 2. Windows 10
-3. 16 GB of RAM (integrated graphics recommend 1 GB or more)
-4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
+3. 16 GB of RAM (Integrated graphics recommend 2 GB or more)
+4. 2.5 Mbps or faster download; 500 Kbps or faster upload.
 
 ## PROCEDURE
 
- ### STEP-1:  Start the sketch command
+### Step 1: Creating a New Sketch
 
-   Select Sketch > Create Sketch.
+1. Launch Autodesk Fusion 360 and open a new design.
+2. Select Create Sketch and choose the Front Plane.
 
- ### STEP-2:  Select the Sketch Plane
+![image alt]()
 
-   Select the Front (XZ) Plane
+### Step 2: Modelling the Base Structure
 
-### STEP-3: Create a Rectangle 
+1. Choose the Two-Point Rectangle option and draw a rectangle measuring 100 mm in length and 30 mm in breadth.
 
-   1.	Select Sketch > Rectangle > Center Rectangle.
-   2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-   3.	Click once to begin placing the rectangle.
-   4.	Type the Tab button and enter the values 100 mm and 60mm for the width and height respectively.
-   5.	Click again to place the rectangle.
-   6.	Click Finish Sketch after completing.
+![image alt]()
 
- ### STEP-4: Extrude Rectangle in XZ Plane
-   1.	Select Extrude.
-   2.	Select the Rectangle sketch.
-   3.	Click again to place the value.
-   4.	Type in the value of 30mm. 
-   5.	Press ENTER to accept the value.
+2. Complete the sketch and select Extrude.
 
- ### STEP-5:  Start the sketch command
-   Select Sketch > Create Sketch.
- ### STEP-6: Select the Sketch Plane
-   Select the FRON SURFACE of rectangular block 
- ### STEP-7: Create a CIRCLE 
-   1.	Select Sketch >CIRCLE  > CENTER CIRCLE.
-   2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-   3.	Click once to begin placing the CIRCLE.
-   4.	Type the Tab button and enter the value DIA 100mm .
-   5.	Click again to place the circle.
-   6.	Click Finish Sketch after completing.
+![image alt]()
 
- ### STEP-8:  Extrude CIRCLE 
-   1.	Select Extrude.
-   2.	Select the Rectangle sketch.
-   3.	Click again to place the value.
-   4.	Type in the value of 20mm. 
-   5.	Press ENTER to accept the value.
+3. Enter 50 mm as the extrusion distance and confirm the feature.
 
- ### STEP-9: Start the sketch command
-   Select Sketch > Create Sketch.
-   
- ### STEP-10: Select the Sketch Plane
-   Select the TOP SURFACE OF RECTANGLE.
-   
- ### STEP-11: Create a line
-	1.Select Line command.
-	2. Draw the projections in the diagram 
-	3. Click Finish Sketch.
-	4. extrude the sketch.
+### Step 3: Constructing the Additional Rectangular Portion
 
-## INPUT
-![image](https://user-images.githubusercontent.com/113594316/198495472-9a69edb1-f0c6-470c-b9ae-fe282fa6a678.png)
+1. Select the Top View of the existing model.
+2. Start a fresh sketch and create another rectangle of 100 mm × 30 mm.
+3. Finish the sketch and use Extrude to extend it by 10 mm.
+
+![image alt]()
+
+### Step 4: Adding the Centre Circle
+
+1. Change to the Front View and select the appropriate face.
+2. Create a new sketch and choose the Center-Point Circle tool.
+3. Draw a central circle with a diameter of 30 mm.
+
+![image alt]()
+
+4. Finish the sketch and extrude the circle to a depth of 20 mm.
+
+![image alt]()
+
+### Step 5: Making the Small Top Square
+
+1. Select the top surface and open a new sketch.
+2. Mark the centre using the given 15 mm reference distances.
+3. Draw a 5 mm square using the Two-Point Rectangle command.
+
+![image alt]()
+
+4. Complete the sketch and extrude the square by 5 mm.
+
+![image alt]()
+
+### Step 6: Adding the Top Circular Portion
+
+1. Create a sketch on the upper face of the model.
+2. Position the circle at a length distance of 15 mm using the breadth as the reference.
+3. Draw a circle of 20 mm diameter.
+
+![image alt]()
+
+4. Finish the sketch and apply an extrusion of 5 mm.
+
+
+### Step 7: Creating the Additional Rectangular Feature
+
+1. Start a sketch on the top plane of the component.
+2. Locate the required position using a 35 mm reference distance.
+3. Draw a 30 mm × 30 mm rectangle.
+4. Finish the sketch and extrude the profile by 10 mm.
+
+### Step 8: Applying Chamfer
+
+1. Select Chamfer from the Modify menu.
+
+![image alt]()
+
+2. Choose the required front edges of the rectangular feature.
+3. Apply the Two-Distance or Distance-and-Angle method.
+4. Set the required angle to 45 degrees and accept the changes.
+
+### Step 9: Finalising the Model
+
+1. Save the final model.
+
+### Step 10: Creating the Engineering Drawing
+
+1. Enter the Drawing workspace from the completed 3D design.
+2. Choose the ISO drawing standard.
+
+![image alt]()
+
+3. Insert the isometric representation of the component.
+
+### Step 11: Creating Orthographic Views
+
+1. Use the Projected View option to generate the required views.
+2. Obtain the Front, Right and Top Views of the model.
+3. Position the views neatly on the drawing sheet.
+
+### Step 12: Dimensioning the Drawing
+
+1. Indicate the overall measurements using Linear Dimensions.
+2. Mark the required Radius and Diameter values.
+3. Include Angular Dimensions wherever required to finish the technical drawing.
 
 ## OUTPUT
 
-## RESULT: 
- Thus, the 3D model is created from given isometric drawing.
+### 3D Model
+
+![image alt]()
+
+### 2D Engineering Drawing
+
+![image alt]()
+
+## RESULT
+
+Thus, the given sketch is drawn and drafted using Fusion 360 tool.
